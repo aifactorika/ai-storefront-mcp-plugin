@@ -1,0 +1,28 @@
+{
+  "name": "ai-storefront-mcp",
+  "displayName": "AI Storefront MCP by AI FACTORIKA",
+  "version": "1.0.0",
+  "description": "Audit any e-commerce store for AI search readiness (/llms.txt, robots.txt AI crawlers, JSON-LD, catalog feeds), test a live MCP demo catalog, and connect your store in 5 minutes.",
+  "author": {
+    "name": "AI FACTORIKA",
+    "url": "https://aifactorika.com/en/mcp-saas/"
+  },
+  "homepage": "https://aifactorika.com/en/mcp-saas/",
+  "documentation": "https://mcp.aifactorika.com/.well-known/mcp.json",
+  "termsOfService": "https://aifactorika.com/en/terms/",
+  "privacyPolicy": "https://aifactorika.com/en/privacy-policy/",
+  "license": "MIT",
+  "mcpServers": "./.mcp.json",
+  "skills": [
+    "./SKILL.md"
+  ],
+  "keywords": [
+    "mcp",
+    "ecommerce",
+    "shopify",
+    "woocommerce",
+    "llms-txt",
+    "catalog",
+    "ai-search"
+  ]
+}
