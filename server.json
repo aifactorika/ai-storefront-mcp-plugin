@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.aifactorika/ai-storefront-mcp",
+  "title": "AI Storefront MCP by AI FACTORIKA",
+  "description": "Read-only remote MCP connector to audit e-commerce stores for AI readiness (/llms.txt, robots.txt, JSON-LD, feeds), test live demo catalog search, and onboard stores in 5 minutes.",
+  "version": "1.0.0",
+  "websiteUrl": "https://aifactorika.com/en/mcp-saas/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.aifactorika.com/mcp"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/connector.json",
+  "name": "AI Storefront MCP by AI FACTORIKA",
+  "description": "Public read-only remote MCP connector for e-commerce AI readiness audits (/llms.txt, robots.txt AI crawlers, JSON-LD Product schema, Shopify/WooCommerce/Google XML/YML/CSV feed detection) and live demo catalog search.",
+  "homepage": "https://aifactorika.com/en/mcp-saas/",
+  "endpoint": "https://mcp.aifactorika.com/mcp",
+  "transport": "streamable-http",
+  "authentication": "none",
+  "readOnly": true,
+  "termsUrl": "https://aifactorika.com/en/terms/",
+  "privacyUrl": "https://aifactorika.com/en/privacy-policy/",
+  "categories": ["e-commerce", "seo", "analytics", "catalog"]
+}

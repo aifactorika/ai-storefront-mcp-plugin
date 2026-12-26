@@ -1,0 +1,13 @@
+{
+  "id": "ai-storefront-mcp",
+  "name": "AI Storefront MCP by AI FACTORIKA",
+  "tagline": "Audit any online store for AI search readiness and connect catalogs to Gemini, Claude, and ChatGPT in 5 minutes.",
+  "description": "Run a 10-second AI readiness audit (/llms.txt, robots.txt AI bots, sitemap.xml, JSON-LD Product schema, and Shopify/WooCommerce/Google XML/YML/CSV feed detection), try live demo catalog queries, and get step-by-step setup guides with a 14-day free trial.",
+  "remoteMcpUrl": "https://mcp.aifactorika.com/mcp",
+  "openApiUrl": "https://mcp.aifactorika.com/openapi-gpt.json",
+  "skillFile": "SKILL.md",
+  "homepageUrl": "https://aifactorika.com/en/mcp-saas/",
+  "termsUrl": "https://aifactorika.com/en/terms/",
+  "privacyUrl": "https://aifactorika.com/en/privacy-policy/",
+  "pricing": "Free audit & demo connector; optional SaaS plans from $99/mo after 14-day free trial (no card required)."
+}
